@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+}
+
+.grid{
+    /* height: 100%; */
+    width: 100vw;
+    display: grid;
+    justify-content: center;
+    /* gap: 20px; */
+    grid-template-columns: 1fr;
+    /* margin-right: 50px; */
+    /* padding: 50px; */
+}
+.logoo{
+    height: 40px;
+    position: relative;
+    width: 40px;
+    display: flex;
+    justify-content: flex-end;
+    align-self: flex-end;
+    align-items: end;
+}
+
+.boxx{
+    
+    background-color: #ff0404;
+    margin: 10% 10% 0 10%;
+    padding: 20px;
+}
+
+@media screen and (min-width: 900px) and (max-width:1300px) {
+    .grid{
+    /* height: 100%; */
+    width: 100vw;
+    display: grid;
+    justify-content: center;
+    /* gap: 20px; */
+    grid-template-columns: repeat(2,1fr);
+}
+}
+
+@media screen and (min-width: 1301px){
+    .grid{
+    /* height: 100%; */
+    width: 100vw;
+    display: grid;
+    justify-content: center;
+    /* gap: 20px; */
+    grid-template-columns: repeat(4,1fr);
+}
+}

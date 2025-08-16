@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100%;
+    width: 95vw;
+    background-color: black;
+    color: white;
+    
+}
+
+.container{
+    padding: 50px 0;
+    display: grid;
+    row-gap: 0.2%;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    
+}
+.wrapper{
+    padding: 10px 10%;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    place-items: center;
+}
+
+.card{
+    position: relative;
+    width: 270px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+    overflow: hidden;
+    text-align: center;
+    
+    /* background-color: red; */
+    
+}
+.card img{
+    height: 350px;
+    width: 270px;
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.5s;
+}
+
+.overlay{
+    height: 0;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* padding: 0 50px; */
+    text-align: center;
+    font-size: 14px;
+    transition: height 0.5s;
+    
+}
+
+.overlay h3{
+    margin-top: 55%;
+    margin-bottom: 5px;
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    /* color: black; */
+    background-color: rgb(0, 0, 0);
+    padding: 2%;
+    border-radius: 10px;
+
+}
+.overlay p{
+    background-color: rgb(0, 0, 0);
+    padding: 2%;
+    border-radius: 10px;
+    
+}
+.overlay .date{
+    background-color: rgb(0, 0, 0);
+    padding: 2%;
+}
+
+.overlay a{
+    margin-top: 10px;
+
+}
+
+.card:hover img{
+    transform: scale(1.2);
+    /* opacity: 0.1 ; */
+    /* background: rgba(0,0,0,0.8); */
+    
+}
+.card:hover .overlay{
+    height: 100%;
+    /* background-color: rgb(255, 255, 255); */
+    color: white;
+
+    
+    
+}
+.btn{
+    padding: 3%;
+    margin-top: 2%;
+    border-radius: 15px;
+    background-color: red;
+    color: white;
+    font-size: bold;
+    border: none;
+}

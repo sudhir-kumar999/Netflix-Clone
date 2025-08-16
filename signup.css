@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+}
+
+.nav{
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.nav img{
+    
+    width: 110px;
+}
+
+.nav a{
+    text-decoration: none;
+    font-size: 18px;
+}
+.seperation{
+    background-color: grey;
+    height: 2px;
+}
+.main{
+    display: flex;
+    /* height: 100%; */
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.box{
+    /* background-color: red; */
+    width: 500px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    
+}
+.box img{
+    width: 300px;
+    height: 70px;
+    margin: 20px;
+}
+.box button{
+    padding: 12px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+}
+
+@media screen and (max-width: 300px) {
+    .nav{
+        display: flex;
+        width: 300px
+        /* justify-content: space-between; */
+    }
+    .seperation{
+        display: none;
+    }
+    .main{
+        
+        width: 100vw;
+        margin: 20px;
+    }
+    .box{
+        margin-top: 50%;
+        width: 90%;
+        /* border: 2px solid black; */
+
+    }
+    .box img{
+        width: 120vw;
+        height: 70px;
+    }
+    .box h1{
+        width: 120vw;
+
+    }
+    .box span{
+        width: 120vw;
+
+    }
+    .box button{
+        width: 120vw;
+
+    }
+}
+
+@media (min-width:300px) and (max-width: 600px) {
+    .nav{
+        display: flex;
+        /* width: 300px */
+        /* justify-content: space-between; */
+    }
+    
+    
+    .main{
+        /* background-color: red; */
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10px;
+    }
+    .box{
+        /* border: 2px solid black; */
+        /* width: 90%; */
+    }
+
+    .box img{
+        margin: 0;
+        height: 60px;
+        width: 260px;
+        
+    }
+    .seperation{
+        /* width: 150vw; */
+        display: none;
+    }
+
+}
